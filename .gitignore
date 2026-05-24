@@ -41,7 +41,9 @@ coverage.xml
 .tmp/
 
 # Claude specific
-.claude/
+.claude/*
+!.claude/settings.json
+!.claude/hooks/
 !agents/
 
 # Node modules (if any JS tools are added)
